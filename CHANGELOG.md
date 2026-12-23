@@ -11,6 +11,12 @@ when it merges.
 
 ## [Unreleased]
 
+### Fixed
+
+- macOS no longer reports the downloaded app as "damaged". It is still not
+  notarized, so allow it once via System Settings → Privacy & Security → Open
+  Anyway.
+
 ## [1.2.0] - 2026-11-13
 
 ### Added

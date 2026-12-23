@@ -4,6 +4,12 @@ A desktop review cockpit for GitLab merge requests and GitHub pull requests.
 Rust + Tauri 2 + React + TypeScript + Vite. Built on the shared
 skeleton [`rust-base`](https://github.com/Myrras/rust-base).
 
+## Install (macOS)
+
+The app is not notarized: on first launch, allow it once via System Settings →
+Privacy & Security → Open Anyway. A downloaded copy of an older release that
+macOS calls "damaged" needs `xattr -cr /Applications/Argus.app`.
+
 ## Prerequisites
 
 - Rust stable (`rust-toolchain.toml` pins `rustfmt` + `clippy`)
